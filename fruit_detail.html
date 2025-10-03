@@ -1,0 +1,12 @@
+{% load static %}
+<link rel="stylesheet" href="{% static '/style.css' %}">
+
+
+<p>Name: {{ fruit.name }}</p>
+
+{% if fruit.photo %}
+<p>Url: {{ fruit.photo.url }}</p>
+<div class="fruit-image-container">
+    <img src="{{ fruit.photo.url }}">
+</div>
+{% endif %}

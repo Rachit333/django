@@ -1,0 +1,7 @@
+<h1>HOME</h1>
+
+{% for fruit in fruits %}
+    <li>{{fruit.name}}</li>
+{% empty %}
+    <p>No fruits</p>
+{% endfor %}
